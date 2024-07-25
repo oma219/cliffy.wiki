@@ -11,3 +11,4 @@
     - [Prepare Example Data #1](https://github.com/oma219/cliffy/wiki/Prepare-dataset-%231)
     - [Build Cliffy Index](https://github.com/oma219/cliffy/wiki/Build-Cliffy-Index)
     - [Run Query with Cliffy](https://github.com/oma219/cliffy/wiki/Run-Query-with-Cliffy)
+    - [Analyze the Results](https://github.com/oma219/cliffy/wiki/Analyze-the-Results)
