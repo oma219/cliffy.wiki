@@ -13,4 +13,5 @@
     - [Run Query with Cliffy](https://github.com/oma219/cliffy/wiki/Run-Query-with-Cliffy)
     - [Analyze the Results](https://github.com/oma219/cliffy/wiki/Analyze-the-Results)
 - [Tutorial: Example Data #2](https://github.com/oma219/cliffy/wiki/Tutorial:-Example-Data-%232)
+    - [Prepare Example Data #2](https://github.com/oma219/cliffy/wiki/Prepare-Example-Data-%232)
   
