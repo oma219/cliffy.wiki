@@ -5,3 +5,4 @@
     - [Full DAP vs Cliff-compressed DAP](https://github.com/oma219/cliffy/wiki/Full-DAP-vs-Cliff%E2%80%90compressed-DAP)
     - [Recommended Settings](https://github.com/oma219/cliffy/wiki/Recommended-Settings)
     - [Commands to Build Index](https://github.com/oma219/cliffy/wiki/Commands-to-Build-Index)
+- [Running a Query](https://github.com/oma219/cliffy/wiki/Running-a-Query)
