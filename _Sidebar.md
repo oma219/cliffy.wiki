@@ -1,3 +1,3 @@
 - Home Page
-- Installation
-- Building Indexes
+- [Installation](https://github.com/oma219/cliffy/wiki/Installation)
+- [Building Indexes](https://github.com/oma219/cliffy/wiki/Building-Indexes)
