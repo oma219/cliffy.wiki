@@ -16,4 +16,5 @@
     - [Prepare Example Data #2](https://github.com/oma219/cliffy/wiki/Prepare-Example-Data-%232)
     - [Build Cliffy Index](https://github.com/oma219/cliffy/wiki/Build-Cliffy-Index-(%232))
     - [Run Query with Cliffy](https://github.com/oma219/cliffy/wiki/Run-Query-with-Cliffy-(%232))
+    - [Analyze the Results](https://github.com/oma219/cliffy/wiki/Analyze-the-Results-(%232))
   
