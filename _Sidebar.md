@@ -7,3 +7,4 @@
     - [Commands to Build Index](https://github.com/oma219/cliffy/wiki/Commands-to-Build-Index)
 - [Running a Query](https://github.com/oma219/cliffy/wiki/Running-a-Query)
     - [Understanding Output Format](https://github.com/oma219/cliffy/wiki/Understanding-Output-from-Cliffy)
+- [Tutorial: Example Data #1](https://github.com/oma219/cliffy/wiki/Tutorial:-Example-Data-%231)
