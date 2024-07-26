@@ -8,12 +8,12 @@
 
 ```
 mkdir cliffy_tutorial/example1_index
-cliffy build --filelist cliffy_tutorial/example1_docs/input_filelist.txt 
-             --output   cliffy_tutorial/example1_index/output 
+cliffy build --filelist cliffy_tutorial/example2_data/input_filelist.txt 
+             --output   cliffy_tutorial/example2_index/output 
              --revcomp 
              --minimizers
              --taxcomp 
              --num-col 7
-             --two-pass cliffy_tutorial/example1_index/temp 
+             --two-pass cliffy_tutorial/example2_index/temp 
              --tmp-size 4GB
 ```
