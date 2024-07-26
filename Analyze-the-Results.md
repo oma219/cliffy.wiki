@@ -10,6 +10,3 @@ python3 analyze_doclisting.py analyze --mate-1 cliffy_tutorial/example1_query/ou
                                       --doc-labels cliffy_tutorial/example1_data/doc_labels.txt 
                                       --output-file cliffy_tutorial/example1_query/read_classifications.cliffy
 ```
-
----
-### Format for output file:
